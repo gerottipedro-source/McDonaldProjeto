@@ -1,0 +1,101 @@
+* { box-sizing: border-box; }
+:root { --red: #db0007; --yellow: #ffc72c; --ink: #242424; --cream: #ffffff; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: 'Montserrat', Arial, sans-serif; color: var(--ink); background: #fff; }
+a { color: inherit; text-decoration: none; }
+.header { max-width: 1200px; margin: auto; padding: 22px 32px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+.logo img { width: 54px; display: block; }
+.menu { display: flex; align-items: center; gap: 34px; font-size: 13px; font-weight: 700; }
+.menu a:hover, .text-link:hover { color: var(--red); }
+.button { display: inline-flex; align-items: center; justify-content: center; background: var(--red); color: white; padding: 16px 24px; border-radius: 28px; font-size: 13px; font-weight: 800; transition: .2s; }
+.button:hover { background: #a90005; transform: translateY(-2px); }
+.button-small { padding: 13px 20px; }
+.intro { max-width: 1200px; min-height: 520px; margin: auto; padding: 58px 32px 76px; display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+.intro-text { flex: 1 1 48%; max-width: 530px; }
+.eyebrow { color: var(--red); font-size: 10px; font-weight: 900; letter-spacing: 2px; }
+h1 { font-size: clamp(48px, 6vw, 76px); line-height: .99; letter-spacing: -4px; margin: 18px 0; font-weight: 900; }
+h1 span { color: var(--red); }
+.intro-text p, .promo-copy p { color: #666; line-height: 1.8; font-size: 14px; max-width: 440px; }
+.intro-actions { display: flex; align-items: center; gap: 25px; margin-top: 28px; flex-wrap: wrap; }
+.text-link { font-size: 12px; font-weight: 800; }
+.text-link span { color: var(--red); font-size: 19px; margin-left: 5px; vertical-align: -1px; }
+.intro-image { flex: 1 1 48%; height: 390px; position: relative; display: flex; align-items: center; justify-content: center; }
+.yellow-circle { position: absolute; width: min(360px, 80%); aspect-ratio: 1; border-radius: 50%; background: var(--yellow); }
+.burger { position: relative; z-index: 1; width: 300px; height: 190px; filter: drop-shadow(0 20px 12px #9b5b3340); transform: rotate(-8deg); }
+.food-bun { position: absolute; width: 100%; height: 70px; top: 0; border-radius: 150px 150px 25px 25px; background: linear-gradient(#f8c56d, #d8872e); border-bottom: 9px solid #b96523; }
+.food-bun:after { content: '••  • •   •• •'; position: absolute; top: 15px; left: 75px; color: #fff0b2; letter-spacing: 8px; font-size: 18px; }
+.food-lettuce { position: absolute; top: 62px; left: -5px; width: 310px; height: 20px; background: #4d9a35; border-radius: 50%; }
+.food-patty { position: absolute; top: 76px; left: 5px; width: 290px; height: 36px; background: #65321f; border-radius: 50%; }
+.food-cheese { position: absolute; top: 104px; left: 18px; width: 265px; height: 25px; background: #ffc928; clip-path: polygon(0 0,100% 0,90% 100%,50% 60%,10% 100%); }
+.food-bun.bottom { top: 124px; height: 50px; border-radius: 12px 12px 50px 50px; border: 0; }
+.image-note { position: absolute; z-index: 2; right: 0; bottom: 24px; background: white; padding: 14px 18px; border-radius: 12px; font-size: 11px; line-height: 1.5; font-weight: 800; box-shadow: 0 8px 30px #00000012; transform: rotate(4deg); }
+.benefits { background: var(--cream); padding: 26px max(32px, calc((100% - 1136px)/2)); display: flex; justify-content: space-between; gap: 25px; }
+.benefit { display: flex; align-items: center; gap: 14px; }
+.benefit-icon { width: 42px; height: 42px; display: grid; place-items: center; background: var(--yellow); color: var(--red); border-radius: 50%; font-size: 22px; font-weight: 900; }
+.benefit strong, .benefit small { display: block; }
+.benefit strong { font-size: 12px; }
+.benefit small { color: #777; font-size: 10px; margin-top: 5px; }
+.section { max-width: 1200px; margin: auto; padding: 100px 32px; }
+.section-heading { display: flex; align-items: end; justify-content: space-between; margin-bottom: 38px; }
+h2 { font-size: clamp(34px, 4vw, 48px); line-height: 1.08; letter-spacing: -2px; margin: 13px 0 0; font-weight: 900; }
+.cards { display: flex; gap: 22px; }
+.food-card { flex: 1; min-width: 0; background: #fff; border: 1px solid #eee; border-radius: 18px; overflow: hidden; transition: .25s; }
+.food-card:hover { transform: translateY(-6px); box-shadow: 0 18px 40px #00000012; }
+.food-art { height: 190px; background: var(--cream); display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+.bigmac-art { transform: none; }
+.bigmac-art .food-bun { width: 170px; height: 48px; top: 52px; }
+.bigmac-art .food-bun:after { display: none; }
+.bigmac-art .food-lettuce { width: 180px; height: 12px; top: 94px; }
+.bigmac-art .food-patty { width: 165px; height: 22px; top: 105px; }
+.bigmac-art .food-cheese { width: 150px; height: 18px; top: 121px; }
+.bigmac-art .food-bun.bottom { width: 170px; height: 30px; top: 132px; }
+.fries-box { position: relative; width: 120px; height: 90px; background: var(--red); margin-top: 35px; clip-path: polygon(0 0,100% 0,85% 100%,15% 100%); }
+.fries-box i { position: absolute; bottom: 65px; width: 17px; height: 75px; background: #ffc72c; border-radius: 5px 5px 0 0; }
+.fries-box i:nth-child(1) { left: 10px; transform: rotate(-9deg); }.fries-box i:nth-child(2) { left: 31px; height: 86px; }.fries-box i:nth-child(3) { left: 52px; height: 78px; }.fries-box i:nth-child(4) { left: 73px; height: 88px; }.fries-box i:nth-child(5) { left: 94px; transform: rotate(9deg); }
+.cup { width: 110px; height: 105px; margin-top: 35px; background: #fff; border: 4px solid #e8e8e8; border-top: 9px solid #ddd; border-radius: 12px 12px 25px 25px; position: relative; transform: perspective(100px) rotateX(-4deg); }
+.cup:before { content: ''; position: absolute; top: -32px; left: 15px; width: 75px; height: 43px; background: #f5f0e7; border-radius: 50% 50% 15% 15%; }
+.cup i { position: absolute; top: -10px; left: 25px; width: 60px; height: 18px; background: #a92b16; border-radius: 50%; z-index: 2; }
+.cup i:nth-child(2) { top: -22px; left: 37px; width: 38px; }.cup i:nth-child(3) { top: -31px; left: 47px; width: 18px; }
+.food-info { padding: 22px; }
+.tag { color: var(--red); text-transform: uppercase; letter-spacing: 1px; font-size: 9px; font-weight: 900; }
+.food-info h3 { font-size: 20px; margin: 9px 0; }
+.food-info p { color: #777; font-size: 11px; line-height: 1.7; min-height: 38px; }
+.food-info a { display: inline-block; color: var(--red); font-size: 11px; font-weight: 900; margin-top: 8px; }
+.food-info a b { font-size: 17px; margin-left: 5px; }
+.promo { background: #ffffff; padding: 65px max(32px, calc((100% - 1136px)/2)); display: flex; align-items: center; justify-content: space-between; gap: 40px; overflow: hidden; }
+.promo-copy { max-width: 510px; }
+.promo-copy .eyebrow { color: var(--red); }
+.promo-copy p { color: #594a24; }
+.button-dark { background: var(--ink); margin-top: 15px; }
+.button-dark:hover { background: #444; }
+.phone { width: 210px; height: 310px; padding: 10px; border-radius: 30px; background: #242424; transform: rotate(8deg); box-shadow: 0 22px 35px #8b641f55; margin: 0 100px 0 0; }
+.phone-screen { height: 100%; border-radius: 22px; background: #fff8e8; padding: 35px 18px; text-align: center; position: relative; overflow: hidden; }
+.phone-logo { color: var(--red); font-size: 42px; font-weight: 900; }
+.phone-screen strong { display: block; font-size: 20px; line-height: 1.1; margin-top: 8px; }
+.phone-deal { background: var(--red); color: white; border-radius: 15px; margin-top: 20px; padding: 12px; font-size: 10px; font-weight: 900; }
+.phone-deal b { display: block; font-size: 35px; }
+.app-section { max-width: 1200px; margin: auto; padding: 75px 32px; display: flex; align-items: center; justify-content: space-between; gap: 35px; }
+.app-section p { max-width: 350px; color: #777; font-size: 12px; line-height: 1.8; }
+.footer { background: #242424; color: white; padding: 32px max(32px, calc((100% - 1136px)/2)); display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.footer-logo { width: 36px; }
+.footer p, .footer a { color: #bbb; font-size: 9px; }
+.footer div { display: flex; gap: 18px; }
+@media (max-width: 760px) {
+  .header { padding: 18px 20px; flex-wrap: wrap; }
+  .menu { order: 3; width: 100%; justify-content: space-between; gap: 12px; overflow-x: auto; }
+  .menu a { white-space: nowrap; font-size: 11px; }
+  .intro { padding: 45px 22px 55px; flex-direction: column; align-items: stretch; gap: 10px; }
+  .intro-image { height: 300px; }
+  .burger { transform: scale(.82) rotate(-8deg); }
+  .image-note { right: 3%; bottom: 8px; }
+  .benefits { padding: 25px 22px; flex-direction: column; gap: 18px; }
+  .section { padding: 65px 22px; }
+  .section-heading { align-items: start; flex-direction: column; gap: 20px; }
+  .cards { flex-direction: column; }
+  .food-art { height: 180px; }
+  .promo { padding: 55px 22px; }
+  .phone { margin: 0 20px 0 0; transform: scale(.82) rotate(8deg); }
+  .app-section { padding: 60px 22px; align-items: start; flex-direction: column; gap: 20px; }
+  .footer { padding: 28px 22px; flex-wrap: wrap; }
+}
+@media (max-width: 420px) { .phone { display: none; } .footer div { width: 100%; } }

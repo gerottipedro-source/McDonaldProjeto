@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="McDonald's — momentos deliciosos para compartilhar.">
+  <title>McDonald's | Amo Muito Tudo Isso</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#" aria-label="McDonald's início">
+      <img src="assets/golden-arches.svg" alt="Arcos dourados do McDonald's">
+    </a>
+    <nav class="menu" aria-label="Navegação principal">
+      <a href="#cardapio">Cardápio</a>
+      <a href="#ofertas">Ofertas</a>
+      <a href="#app">App do Méqui</a>
+      <a href="#sobre">Nossa história</a>
+    </nav>
+    <a class="button button-small" href="#ofertas">Peça agora</a>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="intro-text">
+        <span class="eyebrow">UM CLÁSSICO QUE TODO MUNDO AMA</span>
+        <h1>Hoje merece um<br><span>Big Mac.</span></h1>
+        <p>Do primeiro ao último pedaço, tem sabor de momento feliz. Escolha seu Méqui favorito e aproveite!</p>
+        <div class="intro-actions">
+          <a class="button" href="#cardapio">Ver cardápio</a>
+          <a class="text-link" href="#ofertas">Conheça as ofertas <span>→</span></a>
+        </div>
+      </div>
+      <div class="intro-image">
+        <div class="yellow-circle"></div>
+        <div class="burger" role="img" aria-label="Ilustração de hambúrguer"></div>
+        <span class="image-note">É impossível<br>comer um só!</span>
+      </div>
+    </section>
+
+    <section class="benefits" id="sobre">
+      <div class="benefit"><span class="benefit-icon">♥</span><div><strong>Feito para você</strong><small>Seu pedido do seu jeito.</small></div></div>
+      <div class="benefit"><span class="benefit-icon">⌂</span><div><strong>Perto de você</strong><small>Encontre um Méqui.</small></div></div>
+      <div class="benefit"><span class="benefit-icon">★</span><div><strong>Momentos especiais</strong><small>Sabor que reúne pessoas.</small></div></div>
+    </section>
+
+    <section class="section" id="cardapio">
+      <div class="section-heading">
+        <div><span class="eyebrow">ESCOLHAS DELICIOSAS</span><h2>Tem um Méqui<br>esperando por você.</h2></div>
+        <a class="text-link" href="#ofertas">Ver todas as opções <span>→</span></a>
+      </div>
+      <div class="cards">
+        <article class="food-card">
+          <div class="food-art bigmac-art"><div class="food-bun"></div><div class="food-lettuce"></div><div class="food-patty"></div><div class="food-cheese"></div><div class="food-bun bottom"></div></div>
+          <div class="food-info"><span class="tag">O queridinho</span><h3>Big Mac</h3><p>Dois hambúrgueres, alface, queijo e molho especial.</p><a href="#ofertas">Quero esse <b>→</b></a></div>
+        </article>
+        <article class="food-card">
+          <div class="food-art fries-art"><div class="fries-box"><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="food-info"><span class="tag">Para acompanhar</span><h3>McFritas</h3><p>Douradinhas, crocantes e deliciosas em qualquer hora.</p><a href="#ofertas">Quero esse <b>→</b></a></div>
+        </article>
+        <article class="food-card">
+          <div class="food-art sundae-art"><div class="cup"><i></i><i></i><i></i></div></div>
+          <div class="food-info"><span class="tag">Um doce momento</span><h3>Sundae</h3><p>Sorvete cremoso com cobertura para fechar com chave de ouro.</p><a href="#ofertas">Quero esse <b>→</b></a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="promo" id="ofertas">
+      <div class="promo-copy"><span class="eyebrow">SEU MOMENTO, SEU MÉQUI</span><h2>Tem oferta boa<br>no app!</h2><p>Baixe o App do Méqui e descubra ofertas especiais, facilidades e vantagens para deixar seu dia mais gostoso.</p><a class="button button-dark" href="#app">Quero aproveitar</a></div>
+      <div class="phone" aria-label="Ilustração de celular com o aplicativo"><div class="phone-screen"><div class="phone-logo">M</div><strong>Ofertas<br>do seu jeito.</strong><div class="phone-deal">BIG MAC<br><b>😋</b></div></div></div>
+    </section>
+
+    <section class="app-section" id="app">
+      <div><span class="eyebrow">BAIXE E APROVEITE</span><h2>O Méqui vai<br>com você.</h2></div>
+      <p>Peça seus favoritos, acompanhe novidades e encontre o restaurante mais próximo. Tudo em poucos toques.</p>
+      <a class="button" href="#cardapio">Explorar o site</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="assets/golden-arches.svg" alt="" class="footer-logo">
+    <p>© 2026 Projeto acadêmico inspirado na identidade visual do McDonald's.</p>
+    <div><a href="#sobre">Sobre</a><a href="#cardapio">Cardápio</a><a href="#ofertas">Ofertas</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
